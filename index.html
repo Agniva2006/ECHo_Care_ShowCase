@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EchoCare – Agentic AI System</title>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body {
+  background: radial-gradient(circle at 20% 20%, #0f172a, #000000);
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+</head>
+
+<body class="text-gray-200 font-sans">
+
+<div class="max-w-6xl mx-auto px-6 py-16 space-y-32">
+
+<!-- PROJECT VISION -->
+<section class="fade">
+  <div class="text-center mb-12">
+    <h2 class="text-5xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent mb-6">
+      Project Vision
+    </h2>
+    <div class="w-24 h-1 bg-cyan-400 mx-auto rounded-full"></div>
+  </div>
+
+  <div class="bg-white/5 backdrop-blur-lg border border-cyan-400/20 p-10 rounded-2xl shadow-lg">
+    <p class="text-gray-300 text-lg leading-relaxed text-center">
+      EchoCare explores how agentic AI systems can safely operate in high-risk domains
+      like healthcare and emotional well-being.
+      <br><br>
+      The objective is to move beyond basic chatbot interfaces and design
+      structured, evaluable, safety-aligned AI systems with measurable reliability.
+    </p>
+  </div>
+</section>
+
+
+<!-- IMPORTANCE -->
+<section class="fade">
+  <div class="text-center mb-12">
+    <h2 class="text-5xl font-bold bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent mb-6">
+      Why This Project Matters
+    </h2>
+    <div class="w-24 h-1 bg-purple-400 mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8">
+
+    <div class="bg-white/5 backdrop-blur-lg border border-cyan-400/20 p-8 rounded-2xl transition hover:scale-105 shadow-lg">
+      <div class="text-4xl mb-4">⚠️</div>
+      <h3 class="text-cyan-300 font-semibold text-xl mb-4">Hallucination Risk</h3>
+      <p class="text-gray-400">
+        Many LLM chatbots hallucinate medical advice.
+        EchoCare integrates RAG grounding and evaluation metrics
+        to reduce hallucination risk.
+      </p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-green-400/20 p-8 rounded-2xl transition hover:scale-105 shadow-lg">
+      <div class="text-4xl mb-4">🛡️</div>
+      <h3 class="text-green-300 font-semibold text-xl mb-4">Safety Alignment</h3>
+      <p class="text-gray-400">
+        Crisis intent detection short-circuits unsafe queries,
+        preventing harmful AI responses.
+      </p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-yellow-400/20 p-8 rounded-2xl transition hover:scale-105 shadow-lg">
+      <div class="text-4xl mb-4">📊</div>
+      <h3 class="text-yellow-300 font-semibold text-xl mb-4">Observability</h3>
+      <p class="text-gray-400">
+        Faithfulness scoring, toxicity detection, and tool latency
+        metrics make AI outputs measurable and auditable.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EVOLUTION -->
+<section class="fade">
+  <div class="text-center mb-16">
+    <h2 class="text-5xl font-bold bg-gradient-to-r from-red-400 to-green-400 bg-clip-text text-transparent mb-6">
+      EchoCare Evolution
+    </h2>
+    <div class="w-24 h-1 bg-green-400 mx-auto rounded-full"></div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-10">
+
+    <!-- V1 -->
+    <div class="bg-gradient-to-br from-red-500/10 to-black border border-red-400/20 p-8 rounded-2xl shadow-xl">
+      <h3 class="text-2xl text-red-400 font-bold mb-6">EchoCare v1</h3>
+      <ul class="space-y-3 text-gray-300">
+        <li>• Script-based pipeline architecture</li>
+        <li>• Emotion detection module</li>
+        <li>• CBT & comfort routing</li>
+        <li>• No RAG grounding</li>
+        <li>• No evaluation framework</li>
+      </ul>
+      <p class="mt-6 text-gray-500 text-sm">
+        Established modular structure but lacked agentic reasoning depth.
+      </p>
+    </div>
+
+    <!-- V2 -->
+    <div class="bg-gradient-to-br from-green-500/10 to-black border border-green-400/20 p-8 rounded-2xl shadow-xl">
+      <h3 class="text-2xl text-green-400 font-bold mb-6">EchoCare v2</h3>
+      <ul class="space-y-3 text-gray-300">
+        <li>• ReAct multi-step reasoning loop</li>
+        <li>• FAISS-based Medical RAG</li>
+        <li>• Crisis safety override</li>
+        <li>• Faithfulness & toxicity scoring</li>
+        <li>• Tool execution metrics</li>
+        <li>• Dockerized deployment</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ARCHITECTURE EVOLUTION -->
+<section class="fade">
+  <div class="text-center mb-12">
+    <h2 class="text-5xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent mb-6">
+      Architecture Evolution
+    </h2>
+  </div>
+
+  <div class="flex flex-col md:flex-row justify-center items-center gap-10 text-center text-gray-300">
+
+    <div class="bg-white/5 backdrop-blur-lg border border-red-400/20 p-6 rounded-xl">
+      <p class="text-red-400 font-semibold mb-3">v1 Pipeline</p>
+      <p>User → Emotion → LLM → Response</p>
+    </div>
+
+    <div class="text-4xl text-cyan-400 animate-pulse">→</div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-green-400/20 p-6 rounded-xl">
+      <p class="text-green-400 font-semibold mb-3">v2 Agentic Flow</p>
+      <p>User → Agent → Tool Selection → RAG → LLM → Evaluation → Response</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FUTURE PROSPECTS -->
+<section class="fade">
+  <div class="text-center mb-12">
+    <h2 class="text-5xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-6">
+      Future Prospects & Research Direction
+    </h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-8">
+
+    <div class="bg-white/5 backdrop-blur-lg border border-cyan-400/20 p-6 rounded-xl">
+      <h3 class="text-cyan-300 font-semibold mb-3">Clinical Validation</h3>
+      <p class="text-gray-400">
+        Integrate medically verified knowledge bases and collaborate with healthcare professionals.
+      </p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-green-400/20 p-6 rounded-xl">
+      <h3 class="text-green-300 font-semibold mb-3">Improved Grounding</h3>
+      <p class="text-gray-400">
+        Replace token-overlap scoring with embedding-based faithfulness metrics.
+      </p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-purple-400/20 p-6 rounded-xl">
+      <h3 class="text-purple-300 font-semibold mb-3">Distributed Deployment</h3>
+      <p class="text-gray-400">
+        GPU inference, scalable microservices, and observability dashboards.
+      </p>
+    </div>
+
+    <div class="bg-white/5 backdrop-blur-lg border border-yellow-400/20 p-6 rounded-xl">
+      <h3 class="text-yellow-300 font-semibold mb-3">Multimodal Expansion</h3>
+      <p class="text-gray-400">
+        Integrate image-based symptom analysis and wearable sensor data.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</div>
+</body>
+</html>
